@@ -37,7 +37,7 @@ jobs:
 
       - name: Create Cordova project and build APK
         run: |
-          cordova create my-app blik.launcher.app launcher
+          cordova create my-app my.launcher.app mylauncher
           cd my-app
           RUN_NUM=${{ github.run_number }}
           VERSION_CODE=$((10000 + RUN_NUM))
