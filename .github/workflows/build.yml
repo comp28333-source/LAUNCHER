@@ -45,9 +45,9 @@ jobs:
           cordova platform add android
           cp ../index.html www/index.html
 
-          mkdir -p platforms/android/app/src/main/java/my/menu3/app
-          cat << 'EOF' > platforms/android/app/src/main/java/my/menu3/app/MainActivity.java
-          package my.menu3.app;
+          mkdir -p platforms/android/app/src/main/java/my/launcher/app
+          cat << 'EOF' > platforms/android/app/src/main/java/my/launcher/app/MainActivity.java
+          package my.launcher.app;
 
           import android.app.Activity;
           import android.content.ContentResolver;
